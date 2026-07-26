@@ -26,7 +26,7 @@ This project is a web application built using React and a variety of popular lib
 
 # Installation:
 1.Clone the repository:<br/>
-git clone https://github.com/yourusername/your-project.git<br/>
+git clone https://github.com/Hasir7/resume-builder-main.git<br/>
 2.Change directory to the project folder:<br/>
 cd your-project<br/>
 3.Install the required dependencies:<br/>
@@ -58,7 +58,7 @@ If you have any questions or need further assistance, please contact [mdhasir96@
 Enjoy working with this React project, and feel free to customize it to your specific needs! We welcome your contributions and hope it serves as a valuable resource for your web development endeavors.<br/>
 
 # Live Project Link
-
+https://agent-6a658e77249ebdc0d3dbf6f4--resumebuilder67.netlify.app/
 <br/>
 
 # Project Structure:
