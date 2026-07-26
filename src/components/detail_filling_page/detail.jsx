@@ -2,10 +2,10 @@ import React from 'react'
 import { useForm, FormProvider } from "react-hook-form"
 import { useDispatch } from "react-redux"
 import Stack from '@mui/material/Stack';
-import Personal_Info from "./personal_info"
+import PersonalInfo from "./personal_info"
 import { updateinfo } from "../../state/action"
 import { Button } from "@mui/material"
-import Work_info from "./workexperience"
+import WorkInfo from "./workexperience"
 import Education from "./education"
 import KeySkills from "./keySkills"
 import DrawerAppBar from '../navbar/navbar'
@@ -21,7 +21,6 @@ import { useNavigate } from 'react-router-dom'
 function Detail() {
     const method = useForm()
     const navigate = useNavigate()
-    const { formState: { error } } = useForm();
     // let input = useSelector(state => state.updateinfos)
     //dispacting data to store
     const dispatch = useDispatch()
@@ -80,8 +79,8 @@ function Detail() {
                 {console.log(value, "this is value")}
                 <FormProvider {...method}>
                     <form onSubmit={method.handleSubmit(onSubmit)} >
-                        {value === 0 && (<Personal_Info />)}
-                        {value === 1 && (<Work_info />)}
+                        {value === 0 && (<PersonalInfo />)}
+                        {value === 1 && (<WorkInfo />)}
                         {value === 2 && (<Education />)}
                         {value === 3 && (<KeySkills />)}
 

@@ -70,7 +70,7 @@ return(<>
 
 }
 
- function Work_info(props) {
+ function WorkInfo(props) {
   const { register,formState: { errors }} = useFormContext()
 
   return (
@@ -108,4 +108,4 @@ return(<>
     </Box>
   );
 }
-export default  Work_info;
+export default WorkInfo;
