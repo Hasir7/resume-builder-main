@@ -5,7 +5,7 @@ import Grid from '@mui/material/Grid';
 import { TextField, Typography } from '@mui/material';
 
 
-function Personal_info() {
+function PersonalInfo() {
 
 
   const { register, formState: { errors } } = useFormContext()
@@ -67,4 +67,4 @@ function Personal_info() {
     </Box>
   );
 }
-export default Personal_info;
+export default PersonalInfo;
